@@ -1,0 +1,8 @@
+C:\Users\venuy\Documents\AI powered study buddy planner\backend\src\main\java\com\ai\planner\AiStudyPlannerApplication.java
+C:\Users\venuy\Documents\AI powered study buddy planner\backend\src\main\java\com\ai\planner\config\CorsConfig.java
+C:\Users\venuy\Documents\AI powered study buddy planner\backend\src\main\java\com\ai\planner\controller\AIController.java
+C:\Users\venuy\Documents\AI powered study buddy planner\backend\src\main\java\com\ai\planner\dto\ExplainRequest.java
+C:\Users\venuy\Documents\AI powered study buddy planner\backend\src\main\java\com\ai\planner\dto\PlanRequest.java
+C:\Users\venuy\Documents\AI powered study buddy planner\backend\src\main\java\com\ai\planner\service\AIOrchestratorService.java
+C:\Users\venuy\Documents\AI powered study buddy planner\backend\src\main\java\com\ai\planner\service\AIService.java
+C:\Users\venuy\Documents\AI powered study buddy planner\backend\src\main\java\com\ai\planner\service\GeminiService.java
